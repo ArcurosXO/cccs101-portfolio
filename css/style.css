@@ -743,3 +743,18 @@ thead th {
         text-align: center;
     }
 }
+
+.project-logo {
+    margin: 0.75rem 0 1rem;
+    border: 1px solid #1f2a1f;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #0c0c0c;
+}
+
+.project-logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: -webkit-optimize-contrast;
+}
