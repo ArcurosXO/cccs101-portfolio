@@ -481,3 +481,25 @@ thead th {
     color: #555;
     text-align: center;
 }
+
+.page-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 2rem;
+    align-items: start;
+}
+
+.page-layout .quick-facts {
+    position: sticky;
+    top: 1rem;
+}
+
+@media (max-width: 800px) {
+    .page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .page-layout .quick-facts {
+        position: static;
+    }
+}
