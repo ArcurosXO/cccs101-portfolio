@@ -30,39 +30,81 @@
 <main id="main-content" class="container">
 
     <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">Every HTML and CSS example from the e-portfolio lesson on one page</p>
+        <h1>Projects and works</h1>
+        <p class="subtitle">Collection of the projects and activities that I have accomplished, with descriptions.</p>
     </section>
 
     <section class="project-group">
-        <h2>Artifact Cards</h2>
+        <h2>Algorithms</h2>
         <div class="cards-grid">
-<article class="card">
-    <h3>Payroll Computation Flowchart</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Flowchart | Skills: sequence, input and output</p>
-    <figure>
-        <img src="assets/images/payroll-flowchart.webp" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="800" height="450">
-        <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
+
+<article class="card" id="flood-flowchart">
+    <h3>Flood Warning Algorithm Flowchart</h3>
+    <p class="artifact-meta">Problem Set 3 | Flowchart | Skills: loops, selection, accumulation</p>
+    <figure class="flowchart">
+        <div class="flowchart-scroll" tabindex="0" role="region" aria-label="Flood warning flowchart, scrollable">
+            <img src="assets/images/flood_warning_flowchart.svg"
+                 alt="Flowchart that starts by setting peak water level, sum, hour counter and critical hours to zero. For each of 12 hours it inputs the water level h, outputs a status of normal below 3.0, alert below 5.0, pre-evacuation below 7.0, or critical evacuation otherwise, updates the sum, peak level and critical hour count, then after 12 hours outputs the critical hours, peak water level and average water level and ends."
+                 width="820" height="1500" loading="lazy">
+        </div>
+        <figcaption>
+            Scroll to view the whole chart.
+            <a href="assets/images/flood_warning_flowchart.svg" target="_blank" rel="noopener noreferrer">Open full size</a>
+        </figcaption>
     </figure>
-    <p><strong>What I did:</strong> I turned a part-time worker's payslip into a flowchart, using parallelograms for input and output and rectangles for the gross and net pay computations.</p>
-    <p><strong>What I learned:</strong> Computing net pay before gross pay gives a wrong answer, so the order of steps is part of the logic.</p>
+    <p><strong>What I did:</strong> I designed an algorithm that reads 12 hourly water level readings and classifies each one as normal, alert, pre-evacuation, or critical.</p>
+    <p><strong>What I learned:</strong> A loop will keep running if there is no condition check. So, there must always be a condition that stops the loop from running if it satisfies said condition.</p>
+
 </article>
 
 <article class="card">
-    <h3>Morning Commute Algorithm</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Pseudocode | Skills: selection, decomposition</p>
-    <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
+    <h3>Academic Standing Report</h3>
+    <p class="artifact-meta">Problem Set 2 | Pseudocode | Skills: input, selection, automatic computations, nested conditions</p>
+    <pre tabindex="0"><code>ALGORITHM AcademicStandingReport
+BEGIN
+    PROMPT "Enter student name: "
+    INPUT student_name
+    PROMPT "Enter General Weighted Average: "
+    INPUT gwa
+    PROMPT "Enter total credit units: "
+    INPUT credit_units
+    PROMPT "Enter number of failing grades: "
+    INPUT failing_count
+    PROMPT "Student has violations? (True/False): "
+    INPUT has_violation
+
+    IF gwa &gt; 3.00 OR failing_count &gt; 0 THEN
+        SET student_status &lt;- "Disqualified from graduation."
+        SET honors &lt;- "None"
+    ELSE
+        SET student_status &lt;- "Graduating" THEN
+            IF has_violation == "True" THEN
+                SET honors &lt;- "Disqualified from latin honors due to violations."
+            ELSE
+            IF gwa &lt;= 1.20 THEN
+                SET honors &lt;- "Summa Cum Laude"
+            ELSE IF gwa &lt;= 1.45 THEN
+                SET honors &lt;- "Magna Cum Laude"
+            ELSE IF gwa &lt;= 1.75 THEN
+                SET honors &lt;- "Cum Laude"
+            ELSE IF gwa &lt;= 2.00 THEN
+                SET honors &lt;- "Academic Distinction"
+            ELSE
+                SET honors &lt;- "Regular Graduate"
+            END IF
+    END IF
+
+    DISPLAY "--- STUDENT ACADEMIC STANDING REPORT ---"
+    DISPLAY "Student Name: ", student_name
+    DISPLAY "General Weighted Average: ", gwa
+    DISPLAY "Total Credit Units: ", credit_units
+    DISPLAY "Failing grades: ", failing_count
+    DISPLAY "Has violations: ", has_violation
+    DISPLAY "Student Status: ", student_status
+    DISPLAY "Achieved: ", honors
 END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that chooses how I get to campus, based on the minutes left before class and the cash in my wallet.</p>
-    <p><strong>What I learned:</strong> The order of the conditions matters. If the jeepney check came first, the tricycle branch would never run.</p>
+    <p><strong>What I did:</strong> I wrote pseudocode that takes a student's General Weighted Average (GWA), units, failing grades, and violation record, then decides graduation status and the Latin honors level in a final report.</p>
+    <p><strong>What I learned:</strong> Nested conditions and the order of range checks decide the result. The honors ladder has to run from the strictest GWA to the loosest, or a top student would be labeled with a lower honor.</p>
 </article>
 
         </div>
