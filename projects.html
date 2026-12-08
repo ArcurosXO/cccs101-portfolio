@@ -1,66 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Web E-Portfolio | Projects</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
 
-<header class="site-header">
-    <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
-    </div>
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
-        <li><a href="domains.html">Domains</a></li>
-        <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-
-</header>
-
-<main id="main-content" class="container">
-
-    <section class="hero-section">
-        <h1>Projects and works</h1>
-        <p class="subtitle">Collection of the projects and activities that I have accomplished, with descriptions.</p>
-    </section>
-
-    <section class="project-group">
-        <h2>Algorithms</h2>
-        <div class="cards-grid">
-
-<article class="card" id="flood-flowchart">
-    <h3>Flood Warning Algorithm Flowchart</h3>
-    <p class="artifact-meta">Problem Set 3 | Flowchart | Skills: loops, selection, accumulation</p>
-    <figure class="flowchart">
-        <div class="flowchart-scroll" tabindex="0" role="region" aria-label="Flood warning flowchart, scrollable">
-            <img src="assets/images/flood_warning_flowchart.svg"
-                 alt="Flowchart that starts by setting peak water level, sum, hour counter and critical hours to zero. For each of 12 hours it inputs the water level h, outputs a status of normal below 3.0, alert below 5.0, pre-evacuation below 7.0, or critical evacuation otherwise, updates the sum, peak level and critical hour count, then after 12 hours outputs the critical hours, peak water level and average water level and ends."
-                 width="820" height="1500" loading="lazy">
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">CCCS 101 Portfolio</a>
         </div>
-        <figcaption>
-            Scroll to view the whole chart.
-            <a href="assets/images/flood_warning_flowchart.svg" target="_blank" rel="noopener noreferrer">Open full size</a>
-        </figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I designed an algorithm that reads 12 hourly water level readings and classifies each one as normal, alert, pre-evacuation, or critical.</p>
-    <p><strong>What I learned:</strong> A loop will keep running if there is no condition check. So, there must always be a condition that stops the loop from running if it satisfies said condition.</p>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
 
-</article>
+    </header>
 
-<article class="card">
-    <h3>Academic Standing Report</h3>
-    <p class="artifact-meta">Problem Set 2 | Pseudocode | Skills: input, selection, automatic computations, nested conditions</p>
-    <pre tabindex="0"><code>ALGORITHM AcademicStandingReport
+    <main id="main-content" class="container">
+
+        <section class="hero-section">
+            <h1>Projects and works</h1>
+            <p class="subtitle">Collection of the projects and activities that I have accomplished, with descriptions.
+            </p>
+        </section>
+
+        <nav class="category-nav" aria-label="Project categories">
+            <ul>
+                <li><a href="#algorithms">Algorithms</a></li>
+                <li><a href="#systems-cli">Systems CLI</a></li>
+            </ul>
+        </nav>
+
+        <section class="project-group" id="algorithms" aria-labelledby="algorithms-heading">
+            <h2 id="algorithms-heading">Algorithms</h2>
+            <div class="cards-grid">
+
+                <article class="card" id="flood-flowchart">
+                    <h3>Flood Warning Algorithm Flowchart</h3>
+                    <p class="artifact-meta">Problem Set 3 | Flowchart | Skills: loops, selection, accumulation</p>
+                    <figure class="flowchart">
+                        <div class="flowchart-scroll" tabindex="0" role="region"
+                            aria-label="Flood warning flowchart, scrollable">
+                            <img src="assets/images/flood_warning_flowchart.svg"
+                                alt="Flowchart that starts by setting peak water level, sum, hour counter and critical hours to zero. For each of 12 hours it inputs the water level h, outputs a status of normal below 3.0, alert below 5.0, pre-evacuation below 7.0, or critical evacuation otherwise, updates the sum, peak level and critical hour count, then after 12 hours outputs the critical hours, peak water level and average water level and ends."
+                                width="820" height="1500" loading="lazy">
+                        </div>
+                        <figcaption>
+                            Scroll to view the whole chart.
+                            <a href="assets/images/flood_warning_flowchart.svg" target="_blank"
+                                rel="noopener noreferrer">Open full size</a>
+                        </figcaption>
+                    </figure>
+                    <p><strong>What I did:</strong> I designed an algorithm that reads 12 hourly water level readings
+                        and classifies each one as normal, alert, pre-evacuation, or critical.</p>
+                    <p><strong>What I learned:</strong> A loop will keep running if there is no condition check. So,
+                        there must always be a condition that stops the loop from running if it satisfies said
+                        condition.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Academic Standing Report</h3>
+                    <p class="artifact-meta">Problem Set 2 | Pseudocode | Skills: input, selection, automatic
+                        computations, nested conditions</p>
+                    <pre tabindex="0"><code>ALGORITHM AcademicStandingReport
 BEGIN
     PROMPT "Enter student name: "
     INPUT student_name
@@ -77,10 +92,10 @@ BEGIN
         SET student_status &lt;- "Disqualified from graduation."
         SET honors &lt;- "None"
     ELSE
-        SET student_status &lt;- "Graduating" THEN
-            IF has_violation == "True" THEN
-                SET honors &lt;- "Disqualified from latin honors due to violations."
-            ELSE
+        SET student_status &lt;- "Graduating"
+        IF has_violation == "True" THEN
+            SET honors &lt;- "Disqualified from latin honors due to violations."
+        ELSE
             IF gwa &lt;= 1.20 THEN
                 SET honors &lt;- "Summa Cum Laude"
             ELSE IF gwa &lt;= 1.45 THEN
@@ -92,6 +107,7 @@ BEGIN
             ELSE
                 SET honors &lt;- "Regular Graduate"
             END IF
+        END IF
     END IF
 
     DISPLAY "--- STUDENT ACADEMIC STANDING REPORT ---"
@@ -103,17 +119,46 @@ BEGIN
     DISPLAY "Student Status: ", student_status
     DISPLAY "Achieved: ", honors
 END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that takes a student's General Weighted Average (GWA), units, failing grades, and violation record, then decides graduation status and the Latin honors level in a final report.</p>
-    <p><strong>What I learned:</strong> Nested conditions and the order of range checks decide the result. The honors ladder has to run from the strictest GWA to the loosest, or a top student would be labeled with a lower honor.</p>
-</article>
+                    <p><strong>What I did:</strong> I wrote pseudocode that takes a student's General Weighted Average
+                        (GWA), units, failing grades, and violation record, then decides graduation status and the Latin
+                        honors level in a final report.</p>
+                    <p><strong>What I learned:</strong> Nested conditions and the order of range checks decide the
+                        result. The honors ladder has to run from the strictest GWA to the loosest, or a top student
+                        would be labeled with a lower honor.</p>
+                </article>
 
-        </div>
-    </section>
-</main>
+            </div>
+        </section>
 
-<footer class="site-footer">
-    <p>&copy; 2026 Aquilino III D. Albeza | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
-</footer>
+        <section class="project-group" id="systems-cli" aria-labelledby="systems-cli-heading">
+            <h2 id="systems-cli-heading">Systems CLI</h2>
+            <div class="cards-grid">
+
+                <article class="card" id="studentstats">
+                    <h3>StudentStats: Class Records and Reports</h3>
+                    <p class="artifact-meta">Systems CLI | Final Project | Python console application | Skills: file
+                        handling, input validation, functions, regular expressions</p>
+
+                    <h4>A console application made for recording and tracking students' grades and attendance.</h4>
+
+                    <p><strong>What I learned:</strong> [Describe in your own words what you learned from building it.]
+
+                    <p class="card-actions">
+                        <a class="btn download-btn" href="assets/files/fp_Albeza_StudentStats.zip"
+                            download="fp_Albeza_StudentStats.zip">
+                            Download project (ZIP, 23 KB)
+                        </a>
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+    <footer class="site-footer">
+        <p>&copy; Aquilino III D. Albeza | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+        <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+    </footer>
 </body>
+
 </html>

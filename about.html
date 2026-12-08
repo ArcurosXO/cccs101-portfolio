@@ -1,109 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Web E-Portfolio | About</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
 
-<header class="site-header">
-    <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
-    </div>
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">CCCS 101 Portfolio</a>
+        </div>
 
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" class="active" aria-current="page">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html">Domains</a></li>
-        <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active" aria-current="page">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
 
-</header>
+    </header>
 
+    <main id="main-content" class="container">
 
-<main id="main-content" class="container">
+        <section class="hero-section">
+            <h1>About The Developer</h1>
+            <p class="subtitle">Who I am, what I can do, and where I am headed</p>
+        </section>
 
-    <section class="hero-section">
-        <h1>About Me</h1>
-        <p class="subtitle">Who I am, what I can do, and where I am headed</p>
-    </section>
+        <div class="about-layout">
 
-    <div class="page-layout">
+            <div class="about-main">
 
-        <div class="page-content">
-            <section class="project-group about-intro" aria-labelledby="intro-heading">
-                <h2 id="intro-heading">Hello, I'm [Your Name]</h2>
-
-                <figure class="profile-photo">
-                    <div class="profile-placeholder" role="img" aria-label="Profile photo placeholder">
-                        <span>Profile photo</span>
+                <section class="about-intro" aria-labelledby="intro-heading">
+                    <figure class="about-avatar">
+                        <img src="assets/images/avatarpfp.jpg" alt="Online profile icon of Aquilino" width="200"
+                            height="200">
+                    </figure>
+                    <div>
+                        <h2 id="intro-heading">Hello, I'm Aqui!</h2>
+                        <p>I am currently a first year student at Camarines Sur Polytechnic Colleges.
+                            I aspire to be a game developer who will create tons of games that everyone can play and
+                            enjoy.
+                        </p>
                     </div>
-                    <figcaption>[Your Name]</figcaption>
-                </figure>
+                </section>
 
-                <p>[Write two or three sentences introducing yourself: where you study, what you are learning in CCCS 101, and what you enjoy about computing.]</p>
-            </section>
+                <section aria-labelledby="details-heading">
+                    <h2 id="details-heading">Details</h2>
+                    <dl class="details-list">
+                        <dt>Program</dt>
+                        <dd>Bachelor of Science in Computer Science</dd>
 
-            <section class="project-group" aria-labelledby="details-heading">
-                <h2 id="details-heading">My Details</h2>
-                <dl class="details-list">
-                    <dt>Program</dt>
-                    <dd>Bachelor of Science in Computer Science</dd>
+                        <dt>Year and Section</dt>
+                        <dd>1st Year - Section A</dd>
 
-                    <dt>Year and Section</dt>
-                    <dd>First Year - A</dd>
+                        <dt>Hometown</dt>
+                        <dd>Nabua</dd>
 
-                    <dt>Municipality</dt>
-                    <dd>Nabua</dd>
+                        <dt>Interests</dt>
+                        <dd>Gaming, Game Development, Documentaries, Strategy and Board Games</dd>
+                    </dl>
+                </section>
 
-                    <dt>Interests</dt>
-                    <dd>Gaming, Game Development, Documentaries, </dd>
-                </dl>
-            </section>
-            <section class="project-group" aria-labelledby="skills-heading">
-                <h2 id="skills-heading">Skills</h2>
-                <ul class="skills-list">
-                    <li>1. Game Development using Unity Loader and C#</li>
-                    <li>2. Web Development using HTML and CSS</li>
-                    <li>[Skill 3, e.g. Drawing flowcharts and writing pseudocode]</li>
-                    <li>[Skill 4, e.g. Using Git and the command line]</li>
-                    <li>[Skill 5, optional]</li>
-                </ul>
-            </section>
+                <section aria-labelledby="skills-heading">
+                    <h2 id="skills-heading">Skills</h2>
+                    <ul class="skills-list">
+                        <li>Web Development using HTML and CSS</li>
+                        <li>Game Development using C# and Unity Loader</li>
+                        <li>Programming using Python</li>
+                        <li>General knowledge and usage of CLIs</li>
+                    </ul>
+                </section>
+
+            </div>
+
+            <aside class="about-sidebar" aria-label="Quick facts and goals">
+                <section aria-labelledby="facts-heading">
+                    <h2 id="facts-heading">Quick Facts</h2>
+                    <ul>
+                        <li>I solve rubik's cubes whenever I have nothing to do.</li>
+                        <li>Playing video games are the main reason why I want to pursue game development.</li>
+                        <li>I'm a fast learner, if I'm very motivated.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="goals-heading">
+                    <h2 id="goals-heading">Goals</h2>
+                    <ul>
+                        <li>Finish a game project I'm working on and build more games after.</li>
+                        <li>Learn how to use python non-standard libraries and create applications.</li>
+                        <li>Improve my portfolio as I progress with my goals.</li>
+                    </ul>
+                </section>
+            </aside>
 
         </div>
-        <aside class="quick-facts" aria-labelledby="facts-heading">
-            <h2 id="facts-heading">Quick Facts</h2>
-            <ul>
-                <li>[Fact 1, e.g. Favorite subject so far]</li>
-                <li>[Fact 2, e.g. Programming language I want to learn]</li>
-                <li>[Fact 3, e.g. A hobby outside of school]</li>
-            </ul>
 
-            <h2 id="goals-heading">Goals</h2>
-            <ul>
-                <li>[Goal 1, e.g. Build a working website for my barangay]</li>
-                <li>[Goal 2, e.g. Learn JavaScript this year]</li>
-                <li>[Goal 3, e.g. Graduate with honors]</li>
-            </ul>
-        </aside>
+    </main>
 
-    </div>
-
-</main>
-
-
-<footer class="site-footer">
-    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
-</footer>
+    <footer class="site-footer">
+        <p>&copy; Aquilino III D. Albeza | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+        <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+    </footer>
 </body>
+
 </html>
