@@ -1,145 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Web E-Portfolio | Reflections</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-<a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
 
-<header class="site-header">
-    <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
-    </div>
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html">Domains</a></li>
-        <li><a href="reflections.html" class="active" aria-current="page">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">CCCS 101 Portfolio</a>
+        </div>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html" class="active" aria-current="page">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
 
-</header>
+    </header>
 
 
-<main id="main-content" class="container">
+    <main id="main-content" class="container">
 
-    <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">Every HTML and CSS example from the e-portfolio lesson on one page</p>
-    </section>
+        <section class="hero-section">
+            <h1>Reflections</h1>
+            <p class="subtitle">What I learned about ethics, digital citizenship, and my growth as a computing student
+            </p>
+        </section>
 
-    <section class="project-group">
-        <h2>Artifact Cards</h2>
-        <div class="cards-grid">
+        <div class="reflections-layout">
 
-<article class="card">
-    <h3>Payroll Computation Flowchart</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Flowchart | Skills: sequence, input and output</p>
-    <figure>
-        <img src="assets/images/payroll-flowchart.webp" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="800" height="450">
-        <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I turned a part-time worker's payslip into a flowchart, using parallelograms for input and output and rectangles for the gross and net pay computations.</p>
-    <p><strong>What I learned:</strong> Computing net pay before gross pay gives a wrong answer, so the order of steps is part of the logic.</p>
-</article>
+            <div class="reflections-main">
 
-<article class="card">
-    <h3>Morning Commute Algorithm</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Pseudocode | Skills: selection, decomposition</p>
-    <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
-END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that chooses how I get to campus, based on the minutes left before class and the cash in my wallet.</p>
-    <p><strong>What I learned:</strong> The order of the conditions matters. If the jeepney check came first, the tricycle branch would never run.</p>
-</article>
+                <section class="project-group" id="digital-citizenship" aria-labelledby="dc-heading">
+                    <h2 id="dc-heading">Digital Citizenship and Ethics</h2>
+
+                    <article class="reflection">
+                        <h3>Thoughts about the Usage of Artificial Intelligence</h3>
+                        <p class="artifact-meta">Usage of AI for assistance in projects and tasks</p>
+                        <p><strong>What?</strong> During the past months, I was against the usage of artificial
+                            intelligence
+                            on practically everything. However, there comes as realization that if you want to succeed,
+                            then
+                            you have to adapt. Now I use AI tools to help me in my tasks, such as helping me understand
+                            a concept
+                            that I have a difficult time studying, or giving me suggestions to how I can do some
+                            tasks.</a></p>
+                        <p><strong>So what?</strong> Artificial intelligence comes with its benefits and risks. On one
+                            hand,
+                            it can improve productivity, speed up various tasks, and can easily be accessible for
+                            everyone. On the other hand,
+                            overreliance on AI will most likely not benefit the user, as there is nothing to be learned
+                            if the AI does everything.
+                            So there must always be a limit on how individuals use AI tools.</p>
+                        <p><strong>Now what?</strong> With knowledge that AI tools can help me and is very much a
+                            necessity in the tech field,
+                            I will try to utilize them in a way where I can still improve my skills without them, such
+                            as helping me study, plan,
+                            and suggesting the next course of action I should take. However, I will not use AI to
+                            generate content, as it promotes unoriginality
+                            and plagiarism.
+                        </p>
+                    </article>
+                </section>
+
+                <section class="project-group" id="growth" aria-labelledby="growth-heading">
+                    <h2 id="growth-heading">My Growth as a Computing Student</h2>
+
+                    <article class="reflection">
+                        <h3>Learning how to use Git and GitHub</h3>
+                        <p class="artifact-meta">Command Line Interface</p>
+                        <p><strong>What?</strong> At first, I didn't know how to use CLI terminals such as Command
+                            Prompt, Powershell and Git.
+                            When I was still at senior high school, We were taught how to use Command Prompt, but I
+                            never got to utilize what I learned
+                            because our next activities during that time didn't need the usage of the terminal. But
+                            during the creation of the projects given to
+                            us, I learnt how to use the Command Prompt more, and I have also understood how GitHub and
+                            Git works, with GitHub being a place for putting
+                            your projects into repositories that can then be deployed later on, and Git being the way to
+                            transfer your projects into said repositories,
+                            with its commands being used to add changes and push it into GitHub.</p>
+                        <p><strong>So what?</strong> Through understanding how Git works, I can use commands such as
+                            <code>git add .</code>
+                            to add the most recent changes I have added to my project,
+                            <code>git commit -m "(message)"</code> to commit the added changes,
+                            and then <code>git push</code> to add those changes in the repositories.
+                        </p>
+                        <p><strong>Now what?</strong> Now that I know how to use Git and GitHub, I can use these tools
+                            to share and showcase future projects,
+                            manage my repositories, deploy what I created so that people can utilize it, and collaborate
+                            with other users through discussions and reviews.
+                        </p>
+                    </article>
+                </section>
+
+            </div>
+            <aside class="reflections-sidebar" aria-labelledby="commitments-heading">
+                <h2 id="commitments-heading">Digital Citizenship Commitments</h2>
+                <ol>
+                    <li>Commitment No. 1: I am against the usage of Generative AI.</li>
+                    <li>Commitment No. 2: Security is mandatory to me, I use different passwords for different accounts
+                        and
+                        I enable extra security measures to further protect my accounts and information.
+                    </li>
+                    <li>Commitment No. 3: I will plan first before i start building my projects, so I have an idea
+                        on how I will accomplish parts step-by-step.</li>
+                    <li>Commitment No. 4: Giving credits is always a priority to me, I do not condone plagiarism.</li>
+                </ol>
+            </aside>
 
         </div>
-    </section>
 
-    <section class="project-group">
-        <h2>Reflection Block</h2>
+    </main>
 
-<article class="reflection">
-    <h3>The Farm Drone Case Study</h3>
-    <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-    <p><strong>What happened:</strong> My group analyzed a company whose crop-monitoring drones also filmed backyards and trained face recognition without consent. I mapped the stakeholders and matched each problem to the ACM Code of Ethics.</p>
-    <p><strong>So what:</strong> I first thought the drones were fine because they saved farmers money. The case showed me that a useful system can still cause harm when the people it records are never asked.</p>
-    <p><strong>Now what:</strong> Before I build any app that collects data, I will write down what data it needs, and leave out the rest.</p>
-</article>
-
-    </section>
-
-    <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
-        <div class="cards-grid">
-
-<article class="card">
-    <h3>Disaster Risk Reduction: Flood Warnings</h3>
-    <p class="artifact-meta">Field 2 | Environmental computing</p>
-    <p><strong>What computing does:</strong> River level sensors and rain gauges send readings to a server, which compares them with alert thresholds and sends SMS warnings.</p>
-    <p><strong>Why it matters here:</strong> Towns in the Bicol River basin get earlier warnings, so families in low-lying areas can evacuate before the water rises.</p>
-</article>
-
-        </div>
-
-<div class="table-wrap" tabindex="0" role="region" aria-labelledby="llm-table-caption">
-<table>
-    <caption id="llm-table-caption">One benefit and one risk of Large Language Models</caption>
-    <thead>
-        <tr>
-            <th scope="col">Aspect</th>
-            <th scope="col">Example</th>
-            <th scope="col">What a responsible user does</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <th scope="row">Benefit</th>
-            <td>Explains a hard idea, such as Flexbox axes, in simpler words and with new examples until it makes sense.</td>
-            <td>Uses it as a tutor, then writes the code alone.</td>
-        </tr>
-        <tr>
-            <th scope="row">Risk</th>
-            <td>Hallucination: it can invent facts, sources, or code functions that do not exist.</td>
-            <td>Checks every claim against a trusted source before using it.</td>
-        </tr>
-    </tbody>
-</table>
-</div>
-
-    </section>
-
-
-<aside class="quick-facts">
-    <h2>Sources</h2>
-    <ul class="source-list">
-        <li><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA: weather and flood information</a></li>
-        <li><a href="https://doh.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Health</a></li>
-        <li><a href="https://privacy.gov.ph/" target="_blank" rel="noopener noreferrer">National Privacy Commission</a></li>
-        <li><cite>Applied Computing Domains, Emerging Technologies, and Professional Ethics</cite>, CCCS 101 lesson</li>
-    </ul>
-</aside>
-
-</main>
-
-<footer class="site-footer">
-    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
-</footer>
+    <footer class="site-footer">
+        <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+        <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+    </footer>
 </body>
+
 </html>

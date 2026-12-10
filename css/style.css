@@ -758,3 +758,55 @@ thead th {
     height: auto;
     image-rendering: -webkit-optimize-contrast;
 }
+
+.reflections-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 2rem;
+    align-items: start;
+}
+
+.reflection {
+    padding: 1.25rem;
+    border: 1px solid var(--color-border);
+    border-left: 5px solid var(--color-primary);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+}
+
+.reflection h3 {
+    margin-top: 0;
+}
+
+.reflections-sidebar {
+    position: sticky;
+    top: 1rem;
+    padding: 1.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-surface);
+}
+
+.reflections-sidebar h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+}
+
+.reflections-sidebar ol {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.reflections-sidebar li+li {
+    margin-top: 0.6rem;
+}
+
+@media (max-width: 800px) {
+    .reflections-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .reflections-sidebar {
+        position: static;
+    }
+}

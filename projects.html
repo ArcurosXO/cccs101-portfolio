@@ -74,8 +74,8 @@
 
                 <article class="card">
                     <h3>Academic Standing Report</h3>
-                    <p class="artifact-meta">Problem Set 2 | Pseudocode | Skills: input, selection, automatic
-                        computations, nested conditions</p>
+                    <p class="artifact-meta">Problem Set 2 | Pseudocode | Skills: input, selection, nested conditions
+                    </p>
                     <pre tabindex="0"><code>ALGORITHM AcademicStandingReport
 BEGIN
     PROMPT "Enter student name: "
@@ -124,8 +124,10 @@ END</code></pre>
                         (GWA), units, failing grades, and violation record, then decides graduation status and the Latin
                         honors level in a final report.</p>
                     <p><strong>What I learned:</strong> Nested conditions and the order of range checks decide the
-                        result. The honors ladder has to run from the strictest GWA to the loosest, or a top student
-                        would be labeled with a lower honor.</p>
+                        result. Conditions always has to run from the strictest to the loosest, because when a loose
+                        condition is checked first,
+                        then the stricter condition will be skipped, and results in a program could be incorrect because
+                        of the loose condition being accepted first.</p>
                 </article>
 
             </div>
