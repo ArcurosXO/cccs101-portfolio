@@ -37,15 +37,8 @@
             </p>
         </section>
 
-        <nav class="category-nav" aria-label="Project categories">
-            <ul>
-                <li><a href="#algorithms">Algorithms</a></li>
-                <li><a href="#systems-cli">Systems CLI</a></li>
-            </ul>
-        </nav>
-
-        <section class="project-group" id="computational-thinking" aria-labelledby="algorithms-heading">
-            <h2 id="algorithms-heading">Algorithms</h2>
+        <section class="project-group" id="computational-thinking" aria-labelledby="computational-thinking-heading">
+            <h2 id="computational-thinkings-heading">Computational Thinking</h2>
             <div class="cards-grid">
 
                 <article class="card" id="flood-flowchart">
@@ -199,6 +192,69 @@ END</code></pre>
 
             </div>
         </section>
+
+        <section class="project-group" id="networking-security" aria-labelledby="networking-security-heading">
+            <h2 id="networking-security-heading">Cybersecurity and Networking</h2>
+            <div class="cards-grid">
+
+                <article class="card" id="password-experiment">
+                    <h3>Password Strength Experiment</h3>
+                    <p class="artifact-meta">Cybersecurity | Experiment | Skills: password security and strength, risk
+                        awareness, testing, entropy</p>
+
+                    <figure class="experiment-shot">
+                        <a href="assets/images/passwordexperiment.png" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/images/passwordexperiment.png"
+                                alt="Table titled Password Strength Table with three columns: password, strength rating, and conclusion. It lists eight example passwords. A common password, a keyboard pattern, and a password with a name and numbers are rated very weak. A short random password and a number-for-letter swap phrase are rated weak. A long random password, a symbol-swapped phrase, and a passphrase of five Filipino words are rated strong."
+                                width="905" height="868" loading="lazy">
+                            <span class="visually-hidden"> (opens full size in a new tab)</span>
+                        </a>
+                        <figcaption>Strength ratings of eight example passwords, tested with the Bitwarden Password
+                            Strength Testing Tool. Click to view full size.</figcaption>
+                    </figure>
+
+                    <p><strong>What I did:</strong> I tested eight example passwords in the Bitwarden Password Strength
+                        Testing Tool to compare passwords of differing variation, such ascommon patterns, personal
+                        details, random characters, and a passphrase
+                        of Filipino words. I used made-up examples only, never my real passwords.</p>
+                    <p><strong>What I learned:</strong> Elements of strong passwords include randomness, complexity, and
+                        uniqueness. If a password
+                        can be easily cracked, then your account can easily be hijacked by bad actors with malicious
+                        intent.</p>
+                </article>
+
+                <article class="card" id="network-tests">
+                    <h3>Simple Network Tests from using Command Prompt</h3>
+                    <p class="artifact-meta">Networking and Security | Command Prompt | Skills: basic commands
+                        (ipconfig, ping,
+                        nslookup, tracert)</p>
+
+                    <figure class="experiment-shot">
+                        <a href="assets/images/networkingevidence.png" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/images/networkingevidence.png"
+                                alt="Command Prompt window showing four network commands. ipconfig lists a Realtek Ethernet adapter with DHCP enabled. ping google.com gets 4 replies with 0 percent loss and an average of 58 milliseconds. nslookup google.com returns IPv6 and IPv4 addresses for google.com. tracert google.com shows the first hops, with one timed-out hop."
+                                width="1917" height="1078" loading="lazy">
+                            <span class="visually-hidden"> (opens full size in a new tab)</span>
+                        </a>
+                        <figcaption>Output of ipconfig, ping, nslookup, and tracert run on my own computer. My hardware
+                            address is hidden. Click to view full size.</figcaption>
+                    </figure>
+
+                    <p><strong>What I did:</strong> I ran four commands in Command Prompt to inspect my network:
+                        <code>ipconfig</code> for my adapter settings, <code>ping google.com</code> to test the
+                        connection, <code>nslookup google.com</code> to see DNS in action, and
+                        <code>tracert google.com</code> to follow the route to Google.
+                    </p>
+                    <p><strong>What I learned:</strong> The 4 commands that I ran tells me something:
+                        <code>ipconfig</code> tells me if my device
+                        is connected to the network, <code>ping</code> tells me if the destination network is reachable
+                        and how fast it would reach it,
+                        <code>nslookup</code> tells me how the domain google.com becomes an address, and
+                        <code>tracert</code> tells me the path my data takes to reach the destination.
+                    </p>
+                </article>
+        </section>
+
 
     </main>
     <footer class="site-footer">
