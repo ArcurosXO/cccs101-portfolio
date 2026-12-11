@@ -525,10 +525,6 @@ pre:focus-visible,
     outline-offset: 2px;
 }
 
-.card strong {
-    color: var(--color-text);
-}
-
 .card p {
     color: var(--color-muted);
 }
@@ -666,4 +662,187 @@ pre:focus-visible,
     .quick-facts {
         position: static;
     }
+}
+
+.reflections-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 2rem;
+    align-items: start;
+}
+
+.reflections-main .project-group {
+    scroll-margin-top: 1rem;
+}
+
+.reflection {
+    padding: 1.5rem;
+    border: 1px solid var(--color-border);
+    border-left: 5px solid var(--color-primary);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+}
+
+.reflection h3 {
+    margin-top: 0;
+}
+
+.reflection p {
+    color: var(--color-muted);
+}
+
+.reflection p.artifact-meta {
+    color: var(--color-subtle);
+}
+
+.reflection strong {
+    color: var(--color-focus);
+}
+
+.reflections-sidebar {
+    position: sticky;
+    top: 1rem;
+    padding: 1.5rem;
+    border: 1px solid var(--color-border);
+    border-top: 4px solid var(--color-primary);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+}
+
+.reflections-sidebar h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+}
+
+.reflections-sidebar ol {
+    margin: 0;
+    padding-left: 1.4rem;
+    color: var(--color-muted);
+}
+
+.reflections-sidebar li::marker {
+    color: var(--color-focus);
+    font-weight: 700;
+}
+
+.reflections-sidebar li+li {
+    margin-top: 0.75rem;
+}
+
+@media (max-width: 800px) {
+    .reflections-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .reflections-sidebar {
+        position: static;
+    }
+}
+
+.contact-form {
+    max-width: 600px;
+    padding: 1.5rem;
+    border: 1px solid var(--color-border);
+    border-top: 4px solid var(--color-primary);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+}
+
+.form-field label {
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field textarea {
+    padding: 0.7rem 0.85rem;
+    border: 1px solid var(--color-subtle);
+    border-radius: var(--radius);
+    background: var(--color-bg-black);
+    color: var(--color-text);
+    font: inherit;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.form-field input:hover,
+.form-field textarea:hover {
+    border-color: var(--color-muted);
+}
+
+.form-field input:focus-visible,
+.form-field textarea:focus-visible {
+    border-color: var(--color-focus);
+    outline: 3px solid var(--color-focus);
+    outline-offset: 1px;
+}
+
+.form-field input:user-invalid,
+.form-field textarea:user-invalid {
+    border-color: var(--color-primary);
+    box-shadow: inset 0 0 0 1px var(--color-primary);
+}
+
+.contact-form button.btn {
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}
+
+.form-status {
+    min-height: 1.5rem;
+    margin: 0.75rem 0 0;
+    color: var(--color-focus);
+    font-weight: 600;
+}
+
+.quick-facts ul {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: var(--color-muted);
+}
+
+.quick-facts li+li {
+    margin-top: 0.75rem;
+}
+
+.quick-facts a {
+    overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .flowchart-preview a:hover img,
+    .flowchart-preview a:focus-visible img {
+        transform: none;
+    }
+}
+
+.card,
+.reflection,
+.about-intro,
+.contact-form {
+    min-width: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
