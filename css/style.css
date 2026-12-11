@@ -422,7 +422,7 @@ figcaption {
 
 @media (max-width: 800px) {
     .about-layout {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .about-sidebar {
@@ -738,7 +738,7 @@ pre:focus-visible,
 
 @media (max-width: 800px) {
     .reflections-layout {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .reflections-sidebar {
