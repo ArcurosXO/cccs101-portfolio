@@ -3,7 +3,7 @@
 **Student:** Aquilino III D. Albeza
 **Section:** BSCS-1A
 **GitHub repository:** https://github.com/ArcurosXO/cccs101-portfolio
-**Live site:** 
+**Live site:** https://arcurosxo.github.io/cccs101-portfolio/
 
 ## Pages
 
