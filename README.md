@@ -4,6 +4,7 @@
 **Section:** BSCS-1A
 **GitHub repository:** https://github.com/ArcurosXO/cccs101-portfolio
 **Live site:** https://arcurosxo.github.io/cccs101-portfolio/
+**Youtube Video Demo:** https://youtu.be/oMr-DV_f7Rk
 
 ## Pages
 
